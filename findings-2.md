@@ -27,3 +27,13 @@ bank-deposits/parsian/, delivered-coins/, loan-requests/
 - JWT HS256 secret: not in 10k wordlist + zarpay mutations (random Django key likely).
 - napi API key: docs say manual via support; no api-key string in any JS chunk.
 - Forget-password OTP brute (000000-999999, 40 workers): running.
+
+## Round 3 (2026-12-22)
+- Subdomains: admin/gapi (cert only, no DNS), merchant/docs (GitHub Pages),
+  shop (ArvanCloud), napi (ArvanCloud)
+- S3 bucket zarbucket (s3.ir-thr-at1.arvanstorage.ir): PUBLIC LIST, 117 keys,
+  only images (banners/physical_products/coin_icons) — no dumps
+- irt/bank-deposits/parsian/: company IBAN IR340540126047001710635608,
+  card 6221061252864899, account 47001710635608 (bank 054 Parsian)
+- market/orders/<id>/ detail: 404 (list only, token-scoped)
+- JWT secret: rockyou 14.3M crack running (Python HMAC, multiprocessing)
